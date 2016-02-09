@@ -3,8 +3,8 @@
 This is our Backlog: 
 
 /**February*/
-Home Page Interface 
 <blockquote>
+Home Page Interface 
 </blockquote>
 
 /**March*/
